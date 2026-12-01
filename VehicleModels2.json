@@ -202,17 +202,28 @@
             "audioOut": "",
             "batteryMax": "54",
             "batteryMin": "38",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.44.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.44.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.328125,
+                        "leftXTop": 0.38333335518836975,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6591227650642395,
+                        "rightXBot": 0.6104166507720947,
+                        "rightXTop": 0.5380208492279053,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6624144911766052
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.44.16:554/media/video1",
@@ -243,17 +254,28 @@
             "audioOut": "10.23.55.13",
             "batteryMax": "67.2",
             "batteryMin": "51.2",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "555122d0-b54f-420d-bd09-e1e676f7783d",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.55.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.55.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.36250001192092896,
+                        "leftXTop": 0.4208333194255829,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6558863520622253,
+                        "rightXBot": 0.6411458253860474,
+                        "rightXTop": 0.5687500238418579,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6504735946655273
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "34257555-80a1-4e02-93da-4226d36df860",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.55.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -284,17 +306,28 @@
             "audioOut": "10.23.59.13",
             "batteryMax": "67.2",
             "batteryMin": "51.2",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "555122d0-b54f-420d-bd09-e1e676f7783d",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.59.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.59.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.3291666805744171,
+                        "leftXTop": 0.40677082538604736,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5866035223007202,
+                        "rightXBot": 0.6468749642372131,
+                        "rightXTop": 0.5729166865348816,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5801082253456116
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "34257555-80a1-4e02-93da-4226d36df860",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:ASDrty777@10.23.59.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -361,13 +394,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "148ea86f-de67-46e5-bd32-3508e894e3c5",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.116.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.116.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.3630208671092987,
+                        "leftXTop": 0.41874998807907104,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6818673610687256,
+                        "rightXBot": 0.6479166150093079,
+                        "rightXTop": 0.5838541388511658,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6742895245552063
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "688dca50-1e85-46c1-8441-51d2d8be71cf",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.116.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -398,17 +443,28 @@
             "audioOut": "10.23.213.13",
             "batteryMax": "67.2",
             "batteryMin": "44",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "0060294e-735d-48c6-ab85-128b1f384ce1",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.213.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.213.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.33802083134651184,
+                        "leftXTop": 0.4192708432674408,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6342354416847229,
+                        "rightXBot": 0.6291666626930237,
+                        "rightXTop": 0.5614583492279053,
+                        "rightYBot": 1,
+                        "rightYTop": 0.630987823009491
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "c6e94970-2786-4d7c-ac94-5736f373c18d",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.213.16:554/Streaming/Channels/101",
@@ -465,13 +521,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "1539dfa5-3e2d-4518-906a-fbaf96e10b16",
                     "name": "front2",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.40.17:554/media/video1",
                     "rtspSecondary": "rtsp://admin:camera12!@10.23.40.17:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.22447916865348816,
+                        "leftXTop": 0.3947916626930237,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5714479088783264,
+                        "rightXBot": 0.796875,
+                        "rightXTop": 0.6234375238418579,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5703653693199158
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "c6e94970-2786-4d7c-ac94-5736f373c18d",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.40.16:554/media/video1",
@@ -479,6 +547,7 @@
                     "type": 3
                 },
                 {
+                    "hasDimensions": false,
                     "id": "0060294e-735d-48c6-ab85-128b1f384ce1",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.40.15:554/media/video1",
@@ -509,17 +578,28 @@
             "audioOut": "",
             "batteryMax": "73",
             "batteryMin": "56",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "1539dfa5-3e2d-4518-906a-fbaf96e10b16",
                     "name": "front2",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.68.17:554/media/video1",
                     "rtspSecondary": "rtsp://admin:camera12!@10.23.68.17:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.22447916865348816,
+                        "leftXTop": 0.3947916626930237,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5714479088783264,
+                        "rightXBot": 0.796875,
+                        "rightXTop": 0.6234375238418579,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5703653693199158
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "c6e94970-2786-4d7c-ac94-5736f373c18d",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.68.16:554/media/video1",
@@ -527,6 +607,7 @@
                     "type": 3
                 },
                 {
+                    "hasDimensions": false,
                     "id": "0060294e-735d-48c6-ab85-128b1f384ce1",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:camera12!@10.23.68.15:554/media/video1",
@@ -593,13 +674,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.62.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.62.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.3296875059604645,
+                        "leftXTop": 0.40937504172325134,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5831819772720337,
+                        "rightXBot": 0.6432291269302368,
+                        "rightXTop": 0.589062511920929,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5810168981552124
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.62.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -666,13 +759,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.97.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.97.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.3177083432674408,
+                        "leftXTop": 0.3906250298023224,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5799343585968018,
+                        "rightXBot": 0.6432291269302368,
+                        "rightXTop": 0.582812488079071,
+                        "rightYBot": 1,
+                        "rightYTop": 0.582099437713623
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.97.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -739,13 +844,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.96.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.96.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.3411458432674408,
+                        "leftXTop": 0.41197919845581055,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5777692794799805,
+                        "rightXBot": 0.6541666388511658,
+                        "rightXTop": 0.5880208015441895,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5734390616416931
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.96.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -812,13 +929,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "06e1832f-2184-461e-add5-a1c3f890937c",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.254.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.254.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.3307291865348816,
+                        "leftXTop": 0.39375001192092896,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6526386737823486,
+                        "rightXBot": 0.5942708253860474,
+                        "rightXTop": 0.5401041507720947,
+                        "rightYBot": 1,
+                        "rightYTop": 0.651556134223938
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "0ce40211-3068-45db-bdf5-1d1e65004abc",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.254.16:554/media/video1",
@@ -885,13 +1014,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.71.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.71.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.36145833134651184,
+                        "leftXTop": 0.4140625298023224,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6741157174110413,
+                        "rightXBot": 0.6312499642372131,
+                        "rightXTop": 0.5723958015441895,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6730331182479858
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.71.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -958,13 +1099,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.42.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.42.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.36770835518836975,
+                        "leftXTop": 0.41093751788139343,
+                        "leftYBot": 1,
+                        "leftYTop": 0.7206650972366333,
+                        "rightXBot": 0.6312499642372131,
+                        "rightXTop": 0.5755207538604736,
+                        "rightYBot": 1,
+                        "rightYTop": 0.7141698002815247
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.42.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1031,13 +1184,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "2bf76ae5-11c8-473d-ad8f-c70ee35343b6",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.32.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.32.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.35989585518836975,
+                        "leftXTop": 0.4312500059604645,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6681392192840576,
+                        "rightXBot": 0.6187499761581421,
+                        "rightXTop": 0.5744791626930237,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6745648980140686
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "93974532-778e-4609-83f2-1b53116d41af",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.32.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1068,17 +1233,28 @@
             "audioOut": "",
             "batteryMax": "54.6",
             "batteryMin": "41.6",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "6b38ec39-1b14-45f2-8ee1-988f8171abd3",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.30.15/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.30.15/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.3828125298023224,
+                        "leftXTop": 0.43697917461395264,
+                        "leftYBot": 1,
+                        "leftYTop": 0.7262516617774963,
+                        "rightXBot": 0.6052083373069763,
+                        "rightXTop": 0.5541666746139526,
+                        "rightYBot": 1,
+                        "rightYTop": 0.7316644191741943
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "521a25fb-f717-4fde-a5d9-64e0d05261af",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.30.16:554/Streaming/Channels/101",
@@ -1086,6 +1262,7 @@
                     "type": 1
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a09d4a43-a788-421e-8d2e-1a53a05c40b2",
                     "name": "Termo",
                     "rtspPrimary": "rtsp://10.23.30.13:8554/ugv",
@@ -1116,17 +1293,28 @@
             "audioOut": "",
             "batteryMax": "65.9",
             "batteryMin": "51.2",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "a4fee9af-9911-4150-ae9c-370b30041cb5",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.50.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.50.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.35885417461395264,
+                        "leftXTop": 0.4437499940395355,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6049835681915283,
+                        "rightXBot": 0.6421874761581421,
+                        "rightXTop": 0.5572916865348816,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6059966087341309
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "ac8ec91c-b027-4aec-bcfc-87108e6b1560",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.50.16:554/Streaming/Channels/101",
@@ -1134,6 +1322,7 @@
                     "type": 1
                 },
                 {
+                    "hasDimensions": false,
                     "id": "2d7dfd15-3ced-4f8f-9fc2-38ef919ea28d",
                     "name": "ч",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.50.17:554/cam/realmonitor?channel=1&subtype=0",
@@ -1190,13 +1379,35 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "8c5d62be-f026-4fb3-aaaa-9a6c051fd948",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.92.15:8554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.92.15:8554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.4401041865348816,
+                        "leftXTop": 0.47187501192092896,
+                        "leftYBot": 1,
+                        "leftYTop": 0.5400541424751282,
+                        "rightXBot": 0.7947916388511658,
+                        "rightXTop": 0.6031250357627869,
+                        "rightYBot": 1,
+                        "rightYTop": 0.5378890633583069
+                    }
                 },
                 {
+                    "dimensions": {
+                        "leftXBot": 0.23125001788139343,
+                        "leftXTop": 0.3864583373069763,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6677942872047424,
+                        "rightXBot": 0.503125011920929,
+                        "rightXTop": 0.503125011920929,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6688768863677979
+                    },
+                    "hasDimensions": true,
                     "id": "de25b60b-e0b2-4785-a7c1-b4fc73918bc4",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.92.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1204,6 +1415,17 @@
                     "type": 2
                 },
                 {
+                    "dimensions": {
+                        "leftXBot": 0.4010416865348816,
+                        "leftXTop": 0.41093751788139343,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6558863520622253,
+                        "rightXBot": 0.7328124642372131,
+                        "rightXTop": 0.5666666626930237,
+                        "rightYBot": 1,
+                        "rightYTop": 0.653721272945404
+                    },
+                    "hasDimensions": true,
                     "id": "0e2f3e35-21ff-44eb-96d2-cd945a273436",
                     "name": "в",
                     "rtspPrimary": "rtsp://10.23.92.13:8554/stream",
@@ -1260,6 +1482,17 @@
             ],
             "cameras": [
                 {
+                    "dimensions": {
+                        "leftXBot": 0.4593750238418579,
+                        "leftXTop": 0.5,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6115020513534546,
+                        "rightXBot": 0.8312499523162842,
+                        "rightXTop": 0.6567708849906921,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6039242148399353
+                    },
+                    "hasDimensions": true,
                     "id": "8c5d62be-f026-4fb3-aaaa-9a6c051fd948",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.110.15:554/media/video1",
@@ -1267,6 +1500,17 @@
                     "type": 3
                 },
                 {
+                    "dimensions": {
+                        "leftXBot": 0.23125001788139343,
+                        "leftXTop": 0.3864583373069763,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6677942872047424,
+                        "rightXBot": 0.503125011920929,
+                        "rightXTop": 0.503125011920929,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6688768863677979
+                    },
+                    "hasDimensions": true,
                     "id": "de25b60b-e0b2-4785-a7c1-b4fc73918bc4",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.110.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1274,6 +1518,17 @@
                     "type": 2
                 },
                 {
+                    "dimensions": {
+                        "leftXBot": 0.4010416865348816,
+                        "leftXTop": 0.41093751788139343,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6558863520622253,
+                        "rightXBot": 0.7328124642372131,
+                        "rightXTop": 0.5666666626930237,
+                        "rightYBot": 1,
+                        "rightYTop": 0.653721272945404
+                    },
+                    "hasDimensions": true,
                     "id": "0e2f3e35-21ff-44eb-96d2-cd945a273436",
                     "name": "в",
                     "rtspPrimary": "rtsp://10.23.110.17:8554/stream",
@@ -1340,13 +1595,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "1065a180-da00-414c-a7e0-ec4e1e4007c8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.54.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.54.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.39270833134651184,
+                        "leftXTop": 0.4416666626930237,
+                        "leftYBot": 1,
+                        "leftYTop": 0.7195448279380798,
+                        "rightXBot": 0.6484375,
+                        "rightXTop": 0.5984375476837158,
+                        "rightYBot": 1,
+                        "rightYTop": 0.7120481729507446
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "8ed67e05-8511-42ab-b9a5-ae9d6a8fab2a",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.54.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1377,17 +1644,28 @@
             "audioOut": "",
             "batteryMax": "42",
             "batteryMin": "32",
-            "buttons": [
-            ],
+            "buttons": [],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "840f91c7-a8bb-46e1-be15-e4524a0fec1e",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.48.15:554/Streaming/Channels/101",
                     "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.48.15:554/Streaming/Channels/102",
-                    "type": 1
+                    "type": 1,
+                    "dimensions": {
+                        "leftXBot": 0.3453125059604645,
+                        "leftXTop": 0.4208333492279053,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6883626580238342,
+                        "rightXBot": 0.6291666626930237,
+                        "rightXTop": 0.5552083849906921,
+                        "rightYBot": 1,
+                        "rightYTop": 0.682949960231781
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "c1b16d5f-79c7-4c96-9924-928f53232d7d",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.48.16:554/Streaming/Channels/101",
@@ -1476,13 +1754,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "51897069-080b-4f4b-a917-c85d8d79e9f2",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.10.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.10.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.39218753576278687,
+                        "leftXTop": 0.4479166865348816,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6724693775177002,
+                        "rightXBot": 0.6739583015441895,
+                        "rightXTop": 0.6109374761581421,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6659045219421387
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "b5ad225d-8946-4e5a-8648-fbb1a3e44971",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.10.16:554/cam/realmonitor?channel=1&subtype=0",
@@ -1571,13 +1861,25 @@
             ],
             "cameras": [
                 {
+                    "hasDimensions": true,
                     "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
                     "name": "Front",
                     "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.72.15:554/media/video1",
                     "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.72.15:554/media/video2",
-                    "type": 3
+                    "type": 3,
+                    "dimensions": {
+                        "leftXBot": 0.36145833134651184,
+                        "leftXTop": 0.4140625298023224,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6741157174110413,
+                        "rightXBot": 0.6312499642372131,
+                        "rightXTop": 0.5723958015441895,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6730331182479858
+                    }
                 },
                 {
+                    "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
                     "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.72.16:554/cam/realmonitor?channel=1&subtype=0",
