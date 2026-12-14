@@ -103,6 +103,19 @@
             "portName": "",
             "type": 1,
             "vehicleModelId": "f7826f66-b901-4838-8a69-7f07d1125cc3"
+        },
+                {
+            "autoConnect": false,
+            "baud": 0,
+            "highLatency": false,
+            "host": "10.23.62.14",
+            "id": "848ffe03-fc1a-4b7f-ad5f-ac16844155a7",
+            "name": "Танчик62",
+            "port": 14550,
+            "portDisplayName": "",
+            "portName": "",
+            "type": 1,
+            "vehicleModelId": "13a0c733-6503-4b80-8c28-b6371b749141"
         }
     ],
     "vehicleModels": [
