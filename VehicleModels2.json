@@ -129,6 +129,19 @@
             "portName": "",
             "type": 1,
             "vehicleModelId": "b7498a4e-077a-405e-9786-93d78bf7648d"
+        },
+        {
+            "autoConnect": false,
+            "baud": 0,
+            "highLatency": false,
+            "host": "10.23.39.14",
+            "id": "cf4a6059-e291-40d9-8adf-b920f5e6456f",
+            "name": "Танчик 739",
+            "port": 14550,
+            "portDisplayName": "",
+            "portName": "",
+            "type": 1,
+            "vehicleModelId": "13a0c733-6503-4b80-8c28-b6371b7rrr39"
         }
     ],
     "vehicleModels": [
@@ -2102,6 +2115,123 @@
             "motorTempHost": "",
             "name": "Тарган34",
             "unvAudioOut": "",
+            "winchEnabled": false
+        },
+        {
+            "audioIn": "rtsp://admin:Q!2wazxsw@10.23.39.15:554/media/video2",
+            "audioOut": "",
+            "batteryMax": "67.2",
+            "batteryMin": "51.2",
+            "buttons": [
+                {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 1
+                        }
+                    ],
+                    "id": "84a7d65b-9cf4-46ac-986f-6be23a1d1035",
+                    "name": "Фара Увімкнена"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "ea655420-e932-4de8-b90a-b53149bc108e",
+                    "name": "Фара Вимкнена"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 1
+                        },
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "e3127285-6980-4356-8add-e7af4940cb17",
+                    "name": "Сіткомет перед"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 1
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "32ab9875-2159-474e-b1ba-f87ae8f29ea8",
+                    "name": "Сіткомет зад"
+                }
+            ],
+            "cameras": [
+                {
+                    "dimensions": {
+                        "leftXBot": 0.36145833134651184,
+                        "leftXTop": 0.4140625298023224,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6741157174110413,
+                        "rightXBot": 0.6312499642372131,
+                        "rightXTop": 0.5723958015441895,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6730331182479858
+                    },
+                    "hasDimensions": true,
+                    "id": "484d689e-ae36-4d2f-872f-093f439ba0f8",
+                    "name": "Front",
+                    "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.39.15:554/media/video1",
+                    "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.39.15:554/media/video2",
+                    "type": 3
+                },
+                {
+                    "dimensions": {
+                        "leftXBot": 0.3500000238418579,
+                        "leftXTop": 0.4026041626930237,
+                        "leftYBot": 1,
+                        "leftYTop": 0.724086582660675,
+                        "rightXBot": 0.5770833492279053,
+                        "rightXTop": 0.5395833849906921,
+                        "rightYBot": 1,
+                        "rightYTop": 0.7230040431022644
+                    },
+                    "hasDimensions": false,
+                    "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
+                    "name": "Back",
+                    "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.39.16:554/cam/realmonitor?channel=1&subtype=0",
+                    "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.39.16:554/cam/realmonitor?channel=1&subtype=1",
+                    "type": 2
+                }
+            ],
+            "dimensions": {
+                "leftXBot": 0.36145833134651184,
+                "leftXTop": 0.4140625298023224,
+                "leftYBot": 1,
+                "leftYTop": 0.6741157174110413,
+                "rightXBot": 0.6312499642372131,
+                "rightXTop": 0.5723958015441895,
+                "rightYBot": 1,
+                "rightYTop": 0.6730331182479858
+            },
+            "gcsId": "39",
+            "hikAudioOut": "",
+            "id": "13a0c733-6503-4b80-8c28-b6371b7rrr39",
+            "motorTempHost": "",
+            "name": "Танчик739",
+            "unvAudioOut": "rtsp://admin:Q!2wazxsw@10.23.39.15:554/media/video2",
             "winchEnabled": false
         }
     ]
