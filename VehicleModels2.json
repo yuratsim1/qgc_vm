@@ -142,6 +142,32 @@
             "portName": "",
             "type": 1,
             "vehicleModelId": "13a0c733-6503-4b80-8c28-b6371b7rrr39"
+        },
+        {
+            "autoConnect": false,
+            "baud": 0,
+            "highLatency": false,
+            "host": "10.23.84.14",
+            "id": "4f779411-9da8-4d8c-9c20-d0cc02d6f185",
+            "name": "Ратель S 84",
+            "port": 14550,
+            "portDisplayName": "",
+            "portName": "",
+            "type": 1,
+            "vehicleModelId": "96077c0e-bb3d-4ce7-8d75-6613edc9e28a"
+        },
+        {
+            "autoConnect": false,
+            "baud": 0,
+            "highLatency": false,
+            "host": "10.23.43.14",
+            "id": "5d12e090-3c44-4804-9908-f872b87de6b8",
+            "name": "Рись 43",
+            "port": 14550,
+            "portDisplayName": "",
+            "portName": "",
+            "type": 1,
+            "vehicleModelId": "ba3bf6b0-fbb5-4a04-9be5-b1fb619ed084"
         }
     ],
     "vehicleModels": [
@@ -2198,16 +2224,6 @@
                     "type": 3
                 },
                 {
-                    "dimensions": {
-                        "leftXBot": 0.3500000238418579,
-                        "leftXTop": 0.4026041626930237,
-                        "leftYBot": 1,
-                        "leftYTop": 0.724086582660675,
-                        "rightXBot": 0.5770833492279053,
-                        "rightXTop": 0.5395833849906921,
-                        "rightYBot": 1,
-                        "rightYTop": 0.7230040431022644
-                    },
                     "hasDimensions": false,
                     "id": "a3cb265a-2b0f-491b-9a91-4df861d95e4c",
                     "name": "Back",
@@ -2232,6 +2248,243 @@
             "motorTempHost": "",
             "name": "Танчик739",
             "unvAudioOut": "rtsp://admin:Q!2wazxsw@10.23.39.15:554/media/video2",
+            "winchEnabled": false
+        },
+        {
+            "audioIn": "rtsp://admin:Q12wazxsw@10.23.84.15:554/Streaming/Channels/102",
+            "audioOut": "",
+            "batteryMax": "54.6",
+            "batteryMin": "41.6",
+            "buttons": [
+            ],
+            "cameras": [
+                {
+                    "hasDimensions": false,
+                    "id": "c5e8321a-3de0-41f2-a36e-5b7396cbafce",
+                    "name": "Front",
+                    "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.84.15:554/Streaming/Channels/101",
+                    "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.84.15:554/Streaming/Channels/102",
+                    "type": 1
+                }
+            ],
+            "dimensions": {
+                "leftXBot": 0.30000001192092896,
+                "leftXTop": 0.4000000059604645,
+                "leftYBot": 1,
+                "leftYTop": 0.5,
+                "rightXBot": 0.699999988079071,
+                "rightXTop": 0.6000000238418579,
+                "rightYBot": 1,
+                "rightYTop": 0.5
+            },
+            "gcsId": "",
+            "hikAudioOut": "",
+            "id": "96077c0e-bb3d-4ce7-8d75-6613edc9e28a",
+            "motorTempHost": "",
+            "name": "Ратель 84",
+            "unvAudioOut": "",
+            "winchEnabled": false
+        },
+        {
+            "audioIn": "",
+            "audioOut": "",
+            "batteryMax": "",
+            "batteryMin": "",
+            "buttons": [
+                {
+                    "functions": [
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 0
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 0
+                        },
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 1
+                        }
+                    ],
+                    "id": "51902ec3-7c78-4bda-8815-ba321d81d680",
+                    "name": "Мачта вверх"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 0
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 0
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 1
+                        }
+                    ],
+                    "id": "eaa93332-2530-491a-acd8-ff7c2b2dca2d",
+                    "name": "Мачта вниз"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 0
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "9619a74d-dd05-4d47-b62b-c1a4d00c998c",
+                    "name": "Мачта стоп"
+                }
+            ],
+            "cameras": [
+            ],
+            "dimensions": {
+                "leftXBot": 0.30000001192092896,
+                "leftXTop": 0.4000000059604645,
+                "leftYBot": 1,
+                "leftYTop": 0.5,
+                "rightXBot": 0.699999988079071,
+                "rightXTop": 0.6000000238418579,
+                "rightYBot": 1,
+                "rightYTop": 0.5
+            },
+            "gcsId": "",
+            "hikAudioOut": "",
+            "id": "11c81436-2feb-447c-a8b3-d5db241116a9",
+            "motorTempHost": "",
+            "name": "test",
+            "unvAudioOut": "",
+            "winchEnabled": false
+        },
+        {
+            "audioIn": "rtsp://admin:Q!2wazxsw@10.23.43.15:554/media/video2",
+            "audioOut": "",
+            "batteryMax": "50",
+            "batteryMin": "39",
+            "buttons": [
+                {
+                    "functions": [
+                        {
+                            "servo": 5,
+                            "type": 0,
+                            "value": 1900
+                        }
+                    ],
+                    "id": "414cf1e2-62ce-489b-9798-8f344a2bfefa",
+                    "name": "Фара вкл"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 5,
+                            "type": 0,
+                            "value": 1500
+                        }
+                    ],
+                    "id": "142a8a58-7657-45f9-9819-9957d82840c7",
+                    "name": "Фара викл"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 1
+                        },
+                        {
+                            "servo": 1,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "cff94389-262b-4999-a42d-b9fbe44b71c2",
+                    "name": "Сіткомет передній"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 1
+                        },
+                        {
+                            "servo": 0,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "df93a05a-380a-4a50-81e9-733f57a1a655",
+                    "name": "Сіткомет задній"
+                }
+            ],
+            "cameras": [
+                {
+                    "dimensions": {
+                        "leftXBot": 0.3515625,
+                        "leftXTop": 0.4203124940395355,
+                        "leftYBot": 1,
+                        "leftYTop": 0.6212449073791504,
+                        "rightXBot": 0.6302083134651184,
+                        "rightXTop": 0.5598958134651184,
+                        "rightYBot": 1,
+                        "rightYTop": 0.6190798282623291
+                    },
+                    "hasDimensions": true,
+                    "id": "62eab632-45dd-457c-a457-70286cf80e18",
+                    "name": "Front",
+                    "rtspPrimary": "rtsp://admin:Q!2wazxsw@10.23.43.15:554/media/video1",
+                    "rtspSecondary": "rtsp://admin:Q!2wazxsw@10.23.43.15:554/media/video2",
+                    "type": 3
+                },
+                {
+                    "dimensions": {
+                        "leftXBot": 0.39479169249534607,
+                        "leftXTop": 0.42916667461395264,
+                        "leftYBot": 1,
+                        "leftYTop": 0.7359945774078369,
+                        "rightXBot": 0.6135416626930237,
+                        "rightXTop": 0.5598958730697632,
+                        "rightYBot": 1,
+                        "rightYTop": 0.7251691222190857
+                    },
+                    "hasDimensions": true,
+                    "id": "167f63d0-5654-4840-84cd-f3ce6ed2255b",
+                    "name": "Back",
+                    "rtspPrimary": "rtsp://admin:Q12wazxsw@10.23.43.16:554/cam/realmonitor?channel=1&subtype=0",
+                    "rtspSecondary": "rtsp://admin:Q12wazxsw@10.23.43.16:554/cam/realmonitor?channel=1&subtype=1",
+                    "type": 2
+                }
+            ],
+            "dimensions": {
+                "leftXBot": 0.30000001192092896,
+                "leftXTop": 0.4000000059604645,
+                "leftYBot": 1,
+                "leftYTop": 0.5,
+                "rightXBot": 0.699999988079071,
+                "rightXTop": 0.6000000238418579,
+                "rightYBot": 1,
+                "rightYTop": 0.5
+            },
+            "gcsId": "",
+            "hikAudioOut": "",
+            "id": "ba3bf6b0-fbb5-4a04-9be5-b1fb619ed084",
+            "motorTempHost": "",
+            "name": "Рись43",
+            "unvAudioOut": "rtsp://admin:Q!2wazxsw@10.23.43.15:554/media/video2",
             "winchEnabled": false
         }
     ]
