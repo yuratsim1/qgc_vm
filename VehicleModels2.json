@@ -2020,6 +2020,28 @@
             "batteryMax": "54.6",
             "batteryMin": "41.6",
             "buttons": [
+                 {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 1
+                        }
+                    ],
+                    "id": "51902ec3-7c78-4bda-8815-ba321d81d622",
+                    "name": "Фара вкл"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "51902ec3-7c78-4bda-8815-ba321d81d623",
+                    "name": "Фара викл"
+                },
                 {
                     "functions": [
                         {
@@ -2291,6 +2313,28 @@
             "batteryMax": "",
             "batteryMin": "",
             "buttons": [
+                {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 1
+                        }
+                    ],
+                    "id": "51902ec3-7c78-4bda-8815-ba321d81d622",
+                    "name": "Фара вкл"
+                },
+                {
+                    "functions": [
+                        {
+                            "servo": 2,
+                            "type": 1,
+                            "value": 0
+                        }
+                    ],
+                    "id": "51902ec3-7c78-4bda-8815-ba321d81d623",
+                    "name": "Фара викл"
+                },
                 {
                     "functions": [
                         {
